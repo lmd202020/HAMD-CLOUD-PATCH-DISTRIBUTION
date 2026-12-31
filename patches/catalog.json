@@ -46,8 +46,8 @@
     {
       "id": "7fb2239d-51a6-4d16-9649-2819d7d6f466",
       "name": "Nhẹ Tâm",
-      "category": "mod",
-      "file": "MOD/OGIOS File (nhetam).3105",
+      "category": "aim",
+      "file": "AIM/OGIOS File (nhetam).3105",
       "version": "1.0.0",
       "enabled": true,
       "summary": "Nhẹ Tâm patch",
