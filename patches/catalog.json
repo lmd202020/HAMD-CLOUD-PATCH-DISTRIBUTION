@@ -1,0 +1,62 @@
+
+{
+  "schemaVersion": 1,
+  "name": "HAMD CLOUD PATCH",
+  "description": "HAMD MEDIA remote patch catalog. Managed in the private admin repository.",
+  "patches": [
+    {
+      "id": "61803f02-1db8-4d0c-8152-3b6a365d6f48",
+      "name": "AimBody",
+      "category": "aim",
+      "file": "patches/AIM/OGIOS File (aimbody).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "AimBody patch"
+    },
+    {
+      "id": "22663edf-94e5-4ac6-9923-f4d8381df59a",
+      "name": "AimLock",
+      "category": "aim",
+      "file": "patches/AIM/OGIOS File (aimlock).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "AimLock patch"
+    },
+    {
+      "id": "bcd2d519-4d19-46f9-a316-d74b272c7d22",
+      "name": "AimMagic",
+      "category": "aim",
+      "file": "patches/AIM/OGIOS File (aimmagic).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "AimMagic patch"
+    },
+    {
+      "id": "77f15a9a-34e5-40ee-b00d-958052df8edc",
+      "name": "AimNeck",
+      "category": "aim",
+      "file": "patches/AIM/OGIOS File (aimneck).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "AimNeck patch"
+    },
+    {
+      "id": "7fb2239d-51a6-4d16-9649-2819d7d6f466",
+      "name": "Nhẹ Tâm",
+      "category": "mod",
+      "file": "patches/MOD/OGIOS File (nhetam).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "Nhẹ Tâm patch"
+    },
+    {
+      "id": "5a116767-46f8-47fa-a51e-094028e0dddb",
+      "name": "Định Vị",
+      "category": "location",
+      "file": "patches/DINHVI/OGIOS File (dinhvi).3105",
+      "version": "1.0.0",
+      "enabled": true,
+      "summary": "Định vị patch"
+    }
+  ]
+}
