@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "appStatus": "ONLINE",
+  "maintenance": {
+    "enabled": false,
+    "title": "HỆ THỐNG ĐANG BẢO TRÌ",
+    "message": "HAMD MEDIA hiện đang được bảo trì và nâng cấp hệ thống. Vui lòng quay lại sau.",
+    "expectedBackAt": ""
+  },
+  "minimumBuild": null,
+  "updatedAt": "2026-12-31T00:00:00Z",
+  "patches": {
+    "AIM": { "enabled": true, "displayName": "AIM", "description": "Nhóm chức năng AIM", "version": "1.0.0" },
+    "MOD": { "enabled": true, "displayName": "MOD", "description": "Nhóm chức năng MOD", "version": "1.0.0" },
+    "ĐỊNH VỊ": { "enabled": true, "displayName": "ĐỊNH VỊ", "description": "Nhóm chức năng định vị", "version": "1.0.0" },
+    "NHẸ TÂM": { "enabled": true, "displayName": "NHẸ TÂM", "description": "Patch nhẹ tâm", "version": "1.0.0" },
+    "AIMLOCK": { "enabled": true, "displayName": "AIMLOCK", "description": "Patch AimLock", "version": "1.0.0" },
+    "AIMBODY": { "enabled": true, "displayName": "AIMBODY", "description": "Patch AimBody", "version": "1.0.0" },
+    "AIMMAGIC": { "enabled": true, "displayName": "AIMMAGIC", "description": "Patch AimMagic", "version": "1.0.0" },
+    "AIMNECK": { "enabled": true, "displayName": "AIMNECK", "description": "Patch AimNeck", "version": "1.0.0" }
+  }
+}
