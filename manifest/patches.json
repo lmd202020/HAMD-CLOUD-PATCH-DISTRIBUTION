@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "app": "HAMD MEDIA",
+  "version": 1,
+  "categories": [
+    {
+      "id": "aim",
+      "name": "AIM",
+      "patches": []
+    },
+    {
+      "id": "mod",
+      "name": "MOD",
+      "patches": []
+    },
+    {
+      "id": "dinh-vi",
+      "name": "ĐỊNH VỊ",
+      "patches": []
+    }
+  ]
+}
