@@ -1,4 +1,3 @@
-
 {
   "schemaVersion": 1,
   "name": "HAMD CLOUD PATCH",
@@ -8,55 +7,61 @@
       "id": "61803f02-1db8-4d0c-8152-3b6a365d6f48",
       "name": "AimBody",
       "category": "aim",
-      "file": "patches/AIM/OGIOS File (aimbody).3105",
+      "file": "AIM/OGIOS File (aimbody).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "AimBody patch"
+      "summary": "AimBody patch",
+      "sha256": "3d9eab9e4ad5eab84f0af7f636148c0d79d13b401bbbddb1187d696b5a84ad88"
     },
     {
       "id": "22663edf-94e5-4ac6-9923-f4d8381df59a",
       "name": "AimLock",
       "category": "aim",
-      "file": "patches/AIM/OGIOS File (aimlock).3105",
+      "file": "AIM/OGIOS File (aimlock).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "AimLock patch"
+      "summary": "AimLock patch",
+      "sha256": "eaf77235bd21be6a6aba579036431f0e8225ed5a323d7835931c46b03965b230"
     },
     {
       "id": "bcd2d519-4d19-46f9-a316-d74b272c7d22",
       "name": "AimMagic",
       "category": "aim",
-      "file": "patches/AIM/OGIOS File (aimmagic).3105",
+      "file": "AIM/OGIOS File (aimmagic).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "AimMagic patch"
+      "summary": "AimMagic patch",
+      "sha256": "722d236998cb05686011789637c314dfa761032fe2f34af2716e228c7187d7bc"
     },
     {
       "id": "77f15a9a-34e5-40ee-b00d-958052df8edc",
       "name": "AimNeck",
       "category": "aim",
-      "file": "patches/AIM/OGIOS File (aimneck).3105",
+      "file": "AIM/OGIOS File (aimneck).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "AimNeck patch"
+      "summary": "AimNeck patch",
+      "sha256": "2f60d33cff9a2738bd213b2da4c0b5820d8741093cd81bf3e37fff5823c667a2"
     },
     {
       "id": "7fb2239d-51a6-4d16-9649-2819d7d6f466",
       "name": "Nhẹ Tâm",
       "category": "mod",
-      "file": "patches/MOD/OGIOS File (nhetam).3105",
+      "file": "MOD/OGIOS File (nhetam).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "Nhẹ Tâm patch"
+      "summary": "Nhẹ Tâm patch",
+      "sha256": "515124a03d9b361556af4800769d45f71ae4310d3a4975cf357b977d777b9a1d"
     },
     {
       "id": "5a116767-46f8-47fa-a51e-094028e0dddb",
       "name": "Định Vị",
       "category": "location",
-      "file": "patches/DINHVI/OGIOS File (dinhvi).3105",
+      "file": "DINHVI/OGIOS File (dinhvi).3105",
       "version": "1.0.0",
       "enabled": true,
-      "summary": "Định vị patch"
+      "summary": "Định vị patch",
+      "sha256": "af70991f38d91a2b2f88afb369dd84b2794ca7404cf06e6b82aaefbc877e6b5b"
     }
   ]
 }
