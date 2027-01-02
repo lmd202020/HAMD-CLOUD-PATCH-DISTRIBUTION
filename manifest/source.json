@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "app": "HAMD MEDIA",
-  "version": 1798869501389,
+  "version": 1798868912799,
   "patches": [
     {
       "id": "aimbody",
@@ -17,7 +17,7 @@
       "name": "AimLock",
       "category": "aim",
       "target": "3105",
-      "enabled": true,
+      "enabled": false,
       "file": "patches/AIM/OGIOS File (aimlock).3105",
       "sha256": "eaf77235bd21be6a6aba579036431f0e8225ed5a323d7835931c46b03965b230"
     },
@@ -65,6 +65,15 @@
       "enabled": true,
       "file": "patches/DINH-VI/OGIOS File (dinhvisung).3105",
       "sha256": "bb962887ce6566adc55f7290bbbf912d8f77c0494115dcdd686c17a25c869b4b"
+    },
+    {
+      "id": "86bfcf17-96a1-4cf8-ba16-349e9eaff640",
+      "name": "AIM VIP",
+      "category": "aim",
+      "target": "3105",
+      "enabled": true,
+      "file": "patches/aim/86bfcf17-96a1-4cf8-ba16-349e9eaff640.3105",
+      "sha256": "187f658b8fb73d425fee6317191f3f98aab1995b58a46902e6b16dde56858bf2"
     }
   ]
 }
