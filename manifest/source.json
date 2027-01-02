@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "app": "HAMD MEDIA",
-  "version": 1798868041501,
+  "version": 1798868120013,
   "patches": [
     {
       "id": "aimbody",
       "name": "AimBody",
       "category": "aim",
       "target": "3105",
-      "enabled": false,
+      "enabled": true,
       "file": "patches/AIM/OGIOS File (aimbody).3105",
       "sha256": "3d9eab9e4ad5eab84f0af7f636148c0d79d13b401bbbddb1187d696b5a84ad88"
     },
@@ -65,6 +65,14 @@
       "enabled": true,
       "file": "patches/DINH-VI/OGIOS File (dinhvisung).3105",
       "sha256": "bb962887ce6566adc55f7290bbbf912d8f77c0494115dcdd686c17a25c869b4b"
+    },
+    {
+      "id": "86bfcf17-96a1-4cf8-ba16-349e9eaff640",
+      "name": "AIM VIP",
+      "category": "aim",
+      "target": "3105",
+      "enabled": true,
+      "file": "patches/aim/86bfcf17-96a1-4cf8-ba16-349e9eaff640.3105"
     }
   ]
 }
