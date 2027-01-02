@@ -9,7 +9,8 @@
       "category": "aim",
       "target": "3105",
       "enabled": true,
-      "file": "patches/AIM/OGIOS File (aimbody).3105"
+      "file": "patches/AIM/OGIOS File (aimbody).3105",
+      "sha256": "3d9eab9e4ad5eab84f0af7f636148c0d79d13b401bbbddb1187d696b5a84ad88"
     },
     {
       "id": "aimlock",
@@ -17,7 +18,8 @@
       "category": "aim",
       "target": "3105",
       "enabled": true,
-      "file": "patches/AIM/OGIOS File (aimlock).3105"
+      "file": "patches/AIM/OGIOS File (aimlock).3105",
+      "sha256": "eaf77235bd21be6a6aba579036431f0e8225ed5a323d7835931c46b03965b230"
     },
     {
       "id": "aimmagic",
@@ -25,7 +27,8 @@
       "category": "aim",
       "target": "3105",
       "enabled": true,
-      "file": "patches/AIM/OGIOS File (aimmagic).3105"
+      "file": "patches/AIM/OGIOS File (aimmagic).3105",
+      "sha256": "722d236998cb05686011789637c314dfa761032fe2f34af2716e228c7187d7bc"
     },
     {
       "id": "aimneck",
@@ -33,7 +36,8 @@
       "category": "aim",
       "target": "3105",
       "enabled": true,
-      "file": "patches/AIM/OGIOS File (aimneck).3105"
+      "file": "patches/AIM/OGIOS File (aimneck).3105",
+      "sha256": "2f60d33cff9a2738bd213b2da4c0b5820d8741093cd81bf3e37fff5823c667a2"
     },
     {
       "id": "nhetam",
@@ -41,7 +45,8 @@
       "category": "aim",
       "target": "3105",
       "enabled": true,
-      "file": "patches/AIM/OGIOS File (nhetam).3105"
+      "file": "patches/AIM/OGIOS File (nhetam).3105",
+      "sha256": "515124a03d9b361556af4800769d45f71ae4310d3a4975cf357b977d777b9a1d"
     },
     {
       "id": "modalok",
@@ -49,7 +54,8 @@
       "category": "mod",
       "target": "3105",
       "enabled": true,
-      "file": "patches/MOD/OGIOS File (modalok).3105"
+      "file": "patches/MOD/OGIOS File (modalok).3105",
+      "sha256": "24b204fca3c52002c783f70ba1f37f7607bbe99394de24384cc3423a57b71c7d"
     },
     {
       "id": "dinhvisung",
@@ -57,7 +63,8 @@
       "category": "dinh-vi",
       "target": "3105",
       "enabled": true,
-      "file": "patches/DINH-VI/OGIOS File (dinhvisung).3105"
+      "file": "patches/DINH-VI/OGIOS File (dinhvisung).3105",
+      "sha256": "bb962887ce6566adc55f7290bbbf912d8f77c0494115dcdd686c17a25c869b4b"
     }
   ]
 }
