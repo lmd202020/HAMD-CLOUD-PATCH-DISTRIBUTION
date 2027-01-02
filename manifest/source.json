@@ -8,7 +8,7 @@
       "name": "AimBody",
       "category": "aim",
       "target": "3105",
-      "enabled": false,
+      "enabled": true,
       "file": "patches/AIM/OGIOS File (aimbody).3105",
       "sha256": "3d9eab9e4ad5eab84f0af7f636148c0d79d13b401bbbddb1187d696b5a84ad88"
     },
