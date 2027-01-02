@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "app": "HAMD MEDIA",
-  "version": 1798868912799,
+  "version": 1798869768263,
   "patches": [
     {
       "id": "aimbody",
@@ -17,7 +17,7 @@
       "name": "AimLock",
       "category": "aim",
       "target": "3105",
-      "enabled": false,
+      "enabled": true,
       "file": "patches/AIM/OGIOS File (aimlock).3105",
       "sha256": "eaf77235bd21be6a6aba579036431f0e8225ed5a323d7835931c46b03965b230"
     },
