@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "app": "HAMD MEDIA",
-  "version": 2,
+  "version": 1798869902745,
   "patches": [
     {
       "id": "aimbody",
@@ -65,6 +65,15 @@
       "enabled": true,
       "file": "patches/DINH-VI/OGIOS File (dinhvisung).3105",
       "sha256": "bb962887ce6566adc55f7290bbbf912d8f77c0494115dcdd686c17a25c869b4b"
+    },
+    {
+      "id": "127c28b4-1a76-418b-8bb9-d837cda57969",
+      "name": "AIMBOT",
+      "category": "aim",
+      "target": "3105",
+      "enabled": true,
+      "file": "patches/aim/127c28b4-1a76-418b-8bb9-d837cda57969.3105",
+      "sha256": "af70991f38d91a2b2f88afb369dd84b2794ca7404cf06e6b82aaefbc877e6b5b"
     }
   ]
 }
