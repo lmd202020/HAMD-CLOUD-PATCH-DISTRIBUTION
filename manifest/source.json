@@ -49,24 +49,6 @@
       "sha256": "515124a03d9b361556af4800769d45f71ae4310d3a4975cf357b977d777b9a1d"
     },
     {
-      "id": "aimbot",
-      "name": "AIMBOT",
-      "category": "aim",
-      "target": "3105",
-      "enabled": true,
-      "file": "patches/aim/127c28b4-1a76-418b-8bb9-d837cda57969.3105",
-      "sha256": "af70991f38d91a2b2f88afb369dd84b2794ca7404cf06e6b82aaefbc877e6b5b"
-    },
-    {
-      "id": "86bfcf17-96a1-4cf8-ba16-349e9eaff640",
-      "name": "AIM VIP",
-      "category": "aim",
-      "target": "3105",
-      "enabled": true,
-      "file": "patches/aim/86bfcf17-96a1-4cf8-ba16-349e9eaff640.3105",
-      "sha256": "187f658b8fb73d425fee6317191f3f98aab1995b58a46902e6b16dde56858bf2"
-    },
-    {
       "id": "modalok",
       "name": "MOD Alok",
       "category": "mod",
